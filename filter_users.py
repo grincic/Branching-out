@@ -30,7 +30,6 @@ def filter_users_by_email(email):
       print(user)
 
 
-
 if __name__ == "__main__":
     filter_option = input("What would you like to filter by? (Currently, only 'name' is supported): ").strip().lower()
     
@@ -39,3 +38,6 @@ if __name__ == "__main__":
         filter_users_by_name(name_to_search)
     else:
         print("Filtering by that option is not yet supported.")
+        
+        
+    

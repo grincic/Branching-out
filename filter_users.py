@@ -6,6 +6,10 @@ def filter_users_by_name(name):
     
     filtered_users = [user for user in users if user["name"].lower() == name.lower()]
     
+    if not filtered_users:
+          print(f"Kein Benutzer mit dem Namen ({name}) gefunden")
+          return
+    
     for user in filtered_users:
         print(user)
         
@@ -15,6 +19,10 @@ def filter_users_by_age(age):
       users = json.load(file)
 
   filtered_users = [user for user in users if user.get("age") == age]
+  
+  if not filtered_users:
+      print(f"Kein Benutzer mit dem Alter ({age}) gefunden")
+      return
 
   for user in filtered_users:
       print(user)
@@ -25,6 +33,10 @@ def filter_users_by_email(email):
       users = json.load(file)
 
   filtered_users = [user for user in users if user.get("email", "").lower() == email.lower()]
+  
+  if not filtered_users:
+        print(f"Kein Benutzer mit der Email ({email}) gefunden")
+        return
 
   for user in filtered_users:
       print(user)
